@@ -1,0 +1,21 @@
+product_id,product_name,category,unit_cost,list_price
+1,LipidoStat 20mg,Cardiology,12.5,45.0
+2,CardioVasc 50mg,Cardiology,24.0,82.0
+3,HyperTene 10mg,Cardiology,15.0,52.0
+4,ArteryGuard 5mg,Cardiology,18.5,64.0
+5,RespiClear Inhaler,Respiratory,8.2,34.0
+6,AsthmaShield 100mcg,Respiratory,16.5,68.0
+7,BronchoGrip Syrup,Respiratory,9.0,36.0
+8,FluVaxPro Solution,Respiratory,5.5,28.0
+9,OncoBlock 100mg,Oncology,250.0,850.0
+10,ImmunoCell Injection,Oncology,410.0,1350.0
+11,TumorStop 50mg,Oncology,320.0,980.0
+12,GlucoReg 500mg,Endocrinology,14.0,48.0
+13,InsuliFlow Pen,Endocrinology,38.0,125.0
+14,ThyroHarm 25mcg,Endocrinology,11.5,42.0
+15,MetaControl 850mg,Endocrinology,13.0,45.0
+16,NeuroCalm 10mg,Neurology,22.0,76.0
+17,SynapSept 25mg,Neurology,30.0,95.0
+18,EpilepsyGuard 100mg,Neurology,45.0,155.0
+19,CephaloEase 50mg,Neurology,19.0,62.0
+20,CerebroFlow 20mg,Neurology,28.0,88.0

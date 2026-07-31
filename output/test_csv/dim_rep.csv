@@ -1,0 +1,16 @@
+rep_id,rep_name,email,hire_date,territory_name,region
+1,Alexander Wright,alex.wright@pharmaco.com,2021-03-15,Northeast Metro,East
+2,Beatrice Vance,beatrice.vance@pharmaco.com,2020-06-10,Northeast Metro,East
+3,Carlos Mendoza,carlos.mendoza@pharmaco.com,2019-11-01,Mid-Atlantic,East
+4,Diane Foster,diane.foster@pharmaco.com,2022-01-20,Southeast Hub,South
+5,Edward Kim,edward.kim@pharmaco.com,2021-08-14,Southeast Hub,South
+6,Fiona Gallagher,fiona.gallagher@pharmaco.com,2018-04-05,Midwest Central,Midwest
+7,George Hamilton,george.hamilton@pharmaco.com,2020-09-30,Midwest Central,Midwest
+8,Hannah Abbott,hannah.abbott@pharmaco.com,2023-02-11,Texas South,South
+9,Ian Sterling,ian.sterling@pharmaco.com,2021-05-19,Texas South,South
+10,Julia Roberts,julia.roberts@pharmaco.com,2019-07-22,Pacific Northwest,West
+11,Kevin Bacon,kevin.bacon@pharmaco.com,2022-10-15,California Coast,West
+12,Laura Dern,laura.dern@pharmaco.com,2020-01-08,California Coast,West
+13,Marcus Aurelius,marcus.aurelius@pharmaco.com,2021-12-01,Mountain West,Central
+14,Nina Simone,nina.simone@pharmaco.com,2023-04-18,Mid-Atlantic,East
+15,Oscar Wilde,oscar.wilde@pharmaco.com,2022-06-25,Pacific Northwest,West
